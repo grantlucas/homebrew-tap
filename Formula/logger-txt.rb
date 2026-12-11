@@ -5,13 +5,13 @@
 class LoggerTxt < Formula
   desc "A simple command-line logging tool for daily activity tracking"
   homepage "https://github.com/grantlucas/Logger-TXT"
-  version "4.3.0"
+  version "4.3.1"
   license "GPL-3.0-or-later"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/grantlucas/Logger-TXT/releases/download/v4.3.0/logger-txt_Darwin_x86_64.tar.gz"
-      sha256 "c2b145cdcf607b426e485df35c2a4df2bbc751a1d513b4ca9d1779eb02bfeffd"
+      url "https://github.com/grantlucas/Logger-TXT/releases/download/v4.3.1/logger-txt_Darwin_x86_64.tar.gz"
+      sha256 "d6608245a11919d621d369939766382e46ee22d031e354ff7e07ac3c8beeba5b"
 
       define_method(:install) do
         bin.install "logger-txt"
@@ -19,8 +19,8 @@ class LoggerTxt < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/grantlucas/Logger-TXT/releases/download/v4.3.0/logger-txt_Darwin_arm64.tar.gz"
-      sha256 "cbb1bd7bfbd45895b0d8e7a2f06f3b1adab187de7e2015e8a4fb19286eeb6a0e"
+      url "https://github.com/grantlucas/Logger-TXT/releases/download/v4.3.1/logger-txt_Darwin_arm64.tar.gz"
+      sha256 "399af389c16dd2d8908f5a7be55097261a8826dae7e8a1497f280fc7bbd41b1f"
 
       define_method(:install) do
         bin.install "logger-txt"
@@ -31,16 +31,16 @@ class LoggerTxt < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/grantlucas/Logger-TXT/releases/download/v4.3.0/logger-txt_Linux_x86_64.tar.gz"
-      sha256 "83cc44991024b521f5ac0e8f345b35629e17c8710c4165e08396f63e9461fb1a"
+      url "https://github.com/grantlucas/Logger-TXT/releases/download/v4.3.1/logger-txt_Linux_x86_64.tar.gz"
+      sha256 "15045db94554dff248efe4295d46fb3c281bbb2c9de5c0a6323e9ccd15676be8"
       define_method(:install) do
         bin.install "logger-txt"
         generate_completions_from_executable(bin/"logger-txt", "completion")
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/grantlucas/Logger-TXT/releases/download/v4.3.0/logger-txt_Linux_arm64.tar.gz"
-      sha256 "ad94c18ff7563960f4220f9ee382cbca0f5b978b84645c2c439fa4caa06cd50a"
+      url "https://github.com/grantlucas/Logger-TXT/releases/download/v4.3.1/logger-txt_Linux_arm64.tar.gz"
+      sha256 "cefbd10f7dad94412c5876e7dc12a03921116e6da7a67797c7a1bbc77a95f691"
       define_method(:install) do
         bin.install "logger-txt"
         generate_completions_from_executable(bin/"logger-txt", "completion")

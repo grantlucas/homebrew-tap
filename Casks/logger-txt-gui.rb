@@ -1,6 +1,6 @@
 cask "logger-txt-gui" do
-  version "2.0.5"
-  sha256 "b68e64768679c97031eed213f5437a30481157ae60bc79effce70d36e93a8e62"
+  version "2.0.6"
+  sha256 "262e85d4ac2b591cbe7be5c8dbba54756767c9612d44a9bfc36c1c7e4e7ac55b"
 
   url "https://github.com/grantlucas/Logger-TXT-macOS/releases/download/v#{version}/Logger-TXT-#{version}-macos.zip"
   name "Logger-TXT"

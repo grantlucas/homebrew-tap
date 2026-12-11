@@ -5,21 +5,21 @@
 class Loom < Formula
   desc "A terminal UI for exploring beads issue dependencies"
   homepage "https://github.com/grantlucas/loom"
-  version "1.1.2"
+  version "1.1.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/grantlucas/loom/releases/download/v1.1.2/loom_Darwin_x86_64.tar.gz"
-      sha256 "f73f75502e473caf788256ddf501f7fee91b874d186ff24c8b2a0ef0a3006344"
+      url "https://github.com/grantlucas/loom/releases/download/v1.1.3/loom_Darwin_x86_64.tar.gz"
+      sha256 "5e23e5e5ef6e165d7a427e5b6c24e2ee78fae48ff78b0cd9df623af4789dca19"
 
       define_method(:install) do
         bin.install "loom"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/grantlucas/loom/releases/download/v1.1.2/loom_Darwin_arm64.tar.gz"
-      sha256 "036f2d09e3df8f81ef0f4fed447e3d36fc68617f7a294ebb3c0b9344aaddfc90"
+      url "https://github.com/grantlucas/loom/releases/download/v1.1.3/loom_Darwin_arm64.tar.gz"
+      sha256 "f2c4243ff0dd831c27d4428d3dc9f38a1acd0dc4ea7617be12626d078ddc42b1"
 
       define_method(:install) do
         bin.install "loom"
@@ -29,15 +29,15 @@ class Loom < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/grantlucas/loom/releases/download/v1.1.2/loom_Linux_x86_64.tar.gz"
-      sha256 "87cce6737b8e20bc8de9729afa4d9d5b4ef4b8cd59e71592c5ac31a063fadd02"
+      url "https://github.com/grantlucas/loom/releases/download/v1.1.3/loom_Linux_x86_64.tar.gz"
+      sha256 "592e8f28cbf048abd615a43da0e4c880f397f64b1f2b0f19a9bb6c1815219e5e"
       define_method(:install) do
         bin.install "loom"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/grantlucas/loom/releases/download/v1.1.2/loom_Linux_arm64.tar.gz"
-      sha256 "450a24eba20740cf216b5e0f8007b699bc2227336886f148c6b975f39db630f2"
+      url "https://github.com/grantlucas/loom/releases/download/v1.1.3/loom_Linux_arm64.tar.gz"
+      sha256 "a4aea96cffb4fe35a725b1470c8a341bcb004e811f095ac061d84d565cfffed6"
       define_method(:install) do
         bin.install "loom"
       end
